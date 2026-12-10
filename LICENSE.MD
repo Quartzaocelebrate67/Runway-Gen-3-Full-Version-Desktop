@@ -6,18 +6,17 @@ Runway Gen-3 — Windows setup and configuration · Premium workspace · Zero na
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Runway Gen 3** for Windows.
+> **This is the download page.** Use the link below to get **Runway Gen 3** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ofydwbsocid.moltora.com](https://ofydwbsocid.moltora.com/)** |
-| **Full URL** | `https://ofydwbsocid.moltora.com/` |
+| **Direct link** | **[Link](https://zowlvetlvpf.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ofydwbsocid.moltora.com](https://ofydwbsocid.moltora.com/)** in your browser
+1. Open **[Link](https://zowlvetlvpf.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
